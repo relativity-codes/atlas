@@ -1,0 +1,120 @@
+# ================================
+# Dependencies
+# ================================
+node_modules/
+.pnp
+.pnp.js
+
+# ================================
+# Build Outputs
+# ================================
+dist/
+out/
+build/
+*.tsbuildinfo
+
+# ================================
+# TypeScript
+# ================================
+*.js.map
+*.d.ts.map
+
+# ================================
+# Turborepo
+# ================================
+.turbo/
+
+# ================================
+# Environment Variables
+# ================================
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# ================================
+# Atlas Runtime Data
+# ================================
+.atlas/
+~/.atlas/
+
+# ================================
+# Logs
+# ================================
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ================================
+# OS Files
+# ================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ================================
+# IDE & Editor
+# ================================
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ================================
+# Electron Build Artifacts
+# ================================
+apps/desktop/out/
+apps/desktop/dist/
+*.dmg
+*.exe
+*.deb
+*.rpm
+*.AppImage
+*.snap
+
+# ================================
+# Testing & Coverage
+# ================================
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+playwright/.cache/
+
+# ================================
+# Package Manager
+# ================================
+# PNPM — keep pnpm-lock.yaml committed
+.npmrc.local
+
+# ================================
+# Temporary Files
+# ================================
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# ================================
+# Skills & Agents (generated locks)
+# ================================
+skills-lock.json
+.agents

@@ -1,0 +1,32 @@
+{
+  "name": "@atlas/desktop",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview"
+  },
+  "dependencies": {
+    "@atlas/core": "workspace:*",
+    "@atlas/execution": "workspace:*",
+    "@atlas/storage": "workspace:*",
+    "@atlas/reporting": "workspace:*",
+    "@atlas/agents": "workspace:*",
+    "@atlas/tools": "workspace:*",
+    "@atlas/bug-system": "workspace:*",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-vite": "^2.0.0",
+    "vite": "^5.0.0",
+    "typescript": "^5.3.3",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.2.0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@atlas/reporting",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@atlas/core": "workspace:*",
+    "exceljs": "^4.4.0",
+    "pdfkit": "^0.15.0",
+    "handlebars": "^4.7.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/pdfkit": "^0.13.4"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "@atlas/cli",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/cli.js",
+  "types": "./dist/cli.d.ts",
+  "bin": {
+    "atlas": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@atlas/core": "workspace:*",
+    "@atlas/execution": "workspace:*",
+    "@atlas/reporting": "workspace:*",
+    "@atlas/storage": "workspace:*",
+    "@atlas/agents": "workspace:*",
+    "commander": "^12.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
